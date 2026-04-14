@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Опрос о Пушкине</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Пушкин.Наследие</div>
+        <ul>
+            <li><a href="index.html">Биография</a></li>
+            <li><a href="about.html" class="active">Интерактив</a></li>
+        </ul>
+    </nav>
+
+    <section class="quiz-container">
+        <h2>Маленький опрос</h2>
+        <p id="question">Читали ли вы поэму «Руслан и Людмила»?</p>
+        <div class="buttons">
+   <button class="btn yes"  onclick="handleResponse('yes')">Да</button>
+<button class="btn no"  onclick="handleResponse('no')">Нет</button>
+
+<p id="answer-text"></p>
+</div>      
+ 
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
